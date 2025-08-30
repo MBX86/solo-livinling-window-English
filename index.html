@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>النافذة الإنجليزية - RPG تعليمي</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<h1>النافذة الإنجليزية</h1>
+<h2>تعلم الإنجليزية بطريقة RPG ممتعة وتفاعلية</h2>
+
+<div class="profile">
+  <div><strong>المستوى:</strong> <span id="level">1</span></div>
+  <div>
+    <strong>نقاط الخبرة (XP):</strong> <span id="xp">0</span> / <span id="xpToLevel">100</span>
+    <div class="bar-container">
+      <div id="xpBar" class="bar-xp"></div>
+    </div>
+  </div>
+  <div>
+    <strong>نقاط الصحة (HP):</strong> <span id="hp">100</span> / <span id="maxHp">100</span>
+    <div class="bar-container">
+      <div id="hpBar" class="bar-hp"></div>
+    </div>
+  </div>
+  <div><strong>سحر التجميد المتبقي:</strong> <span id="freezeCount">3</span></div>
+</div>
+
+<div class="task-box">
+  <div class="task-title" id="taskTitle"></div>
+  <ul id="taskList"></ul>
+  <div><strong>واجب اليوم:</strong> <span id="taskHomework"></span></div>
+</div>
+
+<div>
+  <button id="completeBtn">✅ تم إتمام المهمة</button>
+  <button id="skipBtn">❌ فوت المهمة</button>
+  <button id="freezeBtn">❄️ استخدم سحر التجميد</button>
+</div>
+
+<div class="info" id="infoMessage"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
